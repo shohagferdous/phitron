@@ -1,0 +1,1 @@
+{"name":"Local: Link_list_revers_printing","url":"d:\\Phitron\\Basic Data Structures\\Module_7\\Link_list_revers_printing.cpp","tests":[{"id":1751470821738,"input":"10 20 30 40 -1","output":"40 30 20 10"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Phitron\\Basic Data Structures\\Module_7\\Link_list_revers_printing.cpp","group":"local","local":true}

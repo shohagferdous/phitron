@@ -1,0 +1,1 @@
+{"name":"Local: Knapsack_using_DP","url":"d:\\Phitron\\intoduction_to_algorithms\\Module-15\\Knapsack_using_DP.cpp","tests":[{"id":1757442957410,"input":"4\n10 4 7 5\n4 3 2 5\n8","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Phitron\\intoduction_to_algorithms\\Module-15\\Knapsack_using_DP.cpp","group":"local","local":true}

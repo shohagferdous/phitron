@@ -1,0 +1,1 @@
+{"name":"Local: contest","url":"d:\\Phitron\\Basic Data Structures\\Module-20\\contest.cpp","tests":[{"id":1755271209910,"input":"4 7 8 1 3 3 1 -1 -1 -1 -1 -1 -1 -1 -1","output":"1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Phitron\\Basic Data Structures\\Module-20\\contest.cpp","group":"local","local":true}

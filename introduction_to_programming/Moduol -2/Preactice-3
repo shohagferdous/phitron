@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+int main() {
+    int a, b;
+    
+    // Input values
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    // Check if either number divides the other
+    if (a % b == 0) {
+        printf("Yes\n");
+    } else if (b % a == 0) {
+        printf("Yes\n");
+    } else {
+        printf("No\n");
+    }
+
+    return 0;
+}

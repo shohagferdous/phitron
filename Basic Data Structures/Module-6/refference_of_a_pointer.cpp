@@ -1,0 +1,14 @@
+#include<bits/stdc++.h>
+using namespace std;
+void fun(int* p)
+{
+    cout<<*p<<" ";
+}
+int main()
+{
+    int x=10;
+    int*p=&x;
+    fun(p);
+    cout<<*p<<" ";
+    return 0;
+}

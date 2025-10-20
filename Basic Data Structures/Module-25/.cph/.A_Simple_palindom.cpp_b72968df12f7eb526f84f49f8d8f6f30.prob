@@ -1,0 +1,1 @@
+{"name":"Local: A_Simple_palindom","url":"d:\\Phitron\\Basic Data Structures\\Module-25\\A_Simple_palindom.cpp","tests":[{"id":1758825692293,"input":"3\n2\n3\n6","output":"uo\niae\noeiiua"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Phitron\\Basic Data Structures\\Module-25\\A_Simple_palindom.cpp","group":"local","local":true}

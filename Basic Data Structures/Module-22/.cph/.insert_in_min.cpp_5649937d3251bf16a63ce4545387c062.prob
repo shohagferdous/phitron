@@ -1,0 +1,1 @@
+{"name":"Local: insert_in_min","url":"d:\\Phitron\\Basic Data Structures\\Module-22\\insert_in_min.cpp","tests":[{"id":1754242722851,"input":"8\n5 7 9 11 13 15 21 25\n12\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Phitron\\Basic Data Structures\\Module-22\\insert_in_min.cpp","group":"local","local":true}

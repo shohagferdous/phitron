@@ -1,0 +1,1 @@
+{"name":"Local: Link_list_input","url":"d:\\Phitron\\Basic Data Structures\\Module_7\\Link_list_input.cpp","tests":[{"id":1751466030777,"input":"10 20 30 40 -1","output":"10 20 30 40"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Phitron\\Basic Data Structures\\Module_7\\Link_list_input.cpp","group":"local","local":true}

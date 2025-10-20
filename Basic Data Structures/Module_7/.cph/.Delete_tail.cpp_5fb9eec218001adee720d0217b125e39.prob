@@ -1,0 +1,1 @@
+{"name":"Local: Delete_tail","url":"d:\\Phitron\\Basic Data Structures\\Module_7\\Delete_tail.cpp","tests":[{"id":1751480176839,"input":"10 20 30 40 -1","output":"10 20 30"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Phitron\\Basic Data Structures\\Module_7\\Delete_tail.cpp","group":"local","local":true}

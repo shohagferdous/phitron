@@ -1,0 +1,1 @@
+{"name":"Local: Delete_at_linklist","url":"d:\\Phitron\\Basic Data Structures\\Module_7\\Delete_at_linklist.cpp","tests":[{"id":1751473409628,"input":"10 20 30 -1","output":"20 30"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Phitron\\Basic Data Structures\\Module_7\\Delete_at_linklist.cpp","group":"local","local":true}
